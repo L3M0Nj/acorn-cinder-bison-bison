@@ -1,0 +1,38 @@
+{
+  "url": "http://127.0.0.1:8081/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Lineup Lab",
+      "hasCanvas": false,
+      "bodyTextLen": 1836,
+      "bodyTextHash": "437a58d6680f9bc83de2ec14d6290e09439115f128a5d21287e7ebc9a810848d",
+      "bodyTextPrefix": "FANTASY PREMIER LEAGUE Lineup Lab A legal £100m squad built from",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Lineup Lab",
+      "hasCanvas": false,
+      "bodyTextLen": 1836,
+      "bodyTextHash": "437a58d6680f9bc83de2ec14d6290e09439115f128a5d21287e7ebc9a810848d",
+      "bodyTextPrefix": "FANTASY PREMIER LEAGUE Lineup Lab A legal £100m squad built from",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-built.json",
+  "divergesFromBaseline": false,
+  "baselineReasons": []
+}
